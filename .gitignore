@@ -1,3 +1,49 @@
+####################################
+# Ansible
+####################################
+*.retry
+inventory/*.ini
+inventory/*.cfg
+vault.yml
+vault.yaml
+*.vault
+
+###################################
+# Kubernetes
+####################################
+kubeconfig
+*.kubeconfig
+.kube/
+
+###################################
+# Secrets / environment
+####################################
+.env
+.env.*
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+
+####################################
+# IDE / OS
+####################################
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+####################################
+# Temporary / local
+####################################
+tmp/
+.cache/
+
+####################################
+# Terraform
+####################################
+
 # Local .terraform directories
 .terraform/
 
